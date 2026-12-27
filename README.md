@@ -1,5 +1,11 @@
 # RakSAMP — UIF Grup Botu
 
+<p align="center">
+  <a href="https://buymeacoffee.com/haki27">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
+  </a>
+</p>
+
 [**English**](README_EN.md) | **Türkçe**
 
 RakSAMP, **UIF (United Islands Freeroam)** sunucusu için geliştirilmiş otomatik grup botudur. SA-MP fake client altyapısı üzerine kurulu, Node.js/Discord backend ile entegre çalışır.
@@ -174,9 +180,3 @@ CHANGELOG.md      Sürüm geçmişi (Türkçe + English)
 ```
 ## Backend configuration
 Copy Discord/.env.example to Discord/.env and set the bot token, AES secret, and MySQL credentials before starting the backend. The AES secret must contain at least 32 characters. MySQL backup and restore instructions: Discord/BACKUP-RESTORE.md.
-
-<p align="center">
-  <a href="https://buymeacoffee.com/haki27">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50">
-  </a>
-</p>
